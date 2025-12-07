@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: linear-gradient(to right, red 0%, black 5% ,black 95%, red 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.main {
+    background-color: black;
+    width: 80%;
+    margin: auto;
+    min-height: 100%;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    float: left;
+    margin-left: 10px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.menu {
+    float: right;
+    margin-top: 40px;
+    margin-right: 90px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex; /* Добавляем свойство flex для списка */
+    align-items: center; /* Выравниваем элементы списка по центру по вертикали */
+}
+
+.menu ul li {
+    display: inline-block;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    position: relative;
+    font-family: 'Oswald', sans-serif;
+}
+
+.menu ul li a:hover::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: red;
+}
+
+header {
+    background-color: black;
+    height: 160px;
+    border-bottom: #a20000 solid 4px;
+}
+
+.enter {
+    margin-top: 10px;
+    float: right;
+    font-family: "Arial", sans-serif;
+}
+.enter a {
+    border: solid #940000;
+    padding: 2px;
+}
+a:visited, a:link {
+    color: white;
+    text-decoration: none;
+}
+
+table a {
+    color: red !important;
+}
+
+footer {
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+
+.red-bar {
+    background-color: red;
+    height: 2px;
+}
+
+.container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.copy {
+    text-align: center;
+    padding: 5px;
+}
